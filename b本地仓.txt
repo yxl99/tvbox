@@ -44,6 +44,8 @@
 
 { "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yxl99/tvbox/refs/heads/master/pg/jsm.json", "name": "本地smb" },
 
+{ "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yxl99/tvbox/refs/heads/master/pg2026/jsm.json", "name": "新测试本地smb" },
+
 { "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yxl99/tvbox/refs/heads/master/ziyong/bd.json", "name": "备用本地smb" },
 
 { "url": "clan://localhost/2/c18h.pdd", "name": "本地c18h.pdd需要/2下面勿点" },
